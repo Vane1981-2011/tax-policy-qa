@@ -1,8 +1,8 @@
 {
   "v": 2,
-  "b": "2026-12-03T12:31:10+0800",
+  "b": "2026-12-03T20:01:09+0800",
   "maxd": "2026-12-02",
-  "built_at": "2026-12-03T12:31:10+0800",
+  "built_at": "2026-12-03T20:01:09+0800",
   "source_maxd": "2026-12-02",
   "stale_days": 1,
   "freshness": "fresh",
@@ -793,7 +793,7 @@
     {
       "kind": "interp",
       "label": "官方解读",
-      "n": 8615
+      "n": 8616
     },
     {
       "kind": "qa",
@@ -828,16 +828,16 @@
   "enc": "gzip",
   "file": "data.json.gz",
   "bytes": 7799371,
-  "sha256": "dd8484d574d2f02d",
+  "sha256": "4090c42dd75c0b6d",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
-  "lib_bytes": 3979971,
-  "lib_sha256": "3658e2cf009d8404",
+  "lib_bytes": 3980039,
+  "lib_sha256": "1093d86cccd1ea4d",
   "lib_counts": [
     {
       "kind": "interp",
       "label": "官方解读",
-      "n": 8615
+      "n": 8616
     },
     {
       "kind": "qa",
@@ -868,12 +868,12 @@
   "optional_state": "ok",
   "optional_ok": true,
   "optional_error": "",
-  "optional_at": "2026-12-03T12:31:05+0800",
+  "optional_at": "2026-12-03T20:01:04+0800",
   "optional": {
     "state": "ok",
     "ok": true,
     "error": "",
-    "at": "2026-12-03T12:31:05+0800"
+    "at": "2026-12-03T20:01:04+0800"
   },
   "standalone": false,
   "client_safe": false,
