@@ -1,8 +1,8 @@
 {
   "v": 2,
-  "b": "2026-12-13T12:57:51+0800",
+  "b": "2026-12-13T20:15:34+0800",
   "maxd": "2026-12-11",
-  "built_at": "2026-12-13T12:57:51+0800",
+  "built_at": "2026-12-13T20:15:34+0800",
   "source_maxd": "2026-12-11",
   "stale_days": 2,
   "freshness": "fresh",
@@ -803,7 +803,7 @@
     {
       "kind": "zsk",
       "label": "税费知识库",
-      "n": 46661
+      "n": 47632
     },
     {
       "kind": "ksdy",
@@ -827,12 +827,12 @@
   },
   "enc": "gzip",
   "file": "data.json.gz",
-  "bytes": 7860278,
-  "sha256": "3729d024de2796f5",
+  "bytes": 7860279,
+  "sha256": "e7c94b27036ee995",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
-  "lib_bytes": 3963871,
-  "lib_sha256": "dc763a8ecb644742",
+  "lib_bytes": 4008465,
+  "lib_sha256": "0dc03755256849cf",
   "lib_counts": [
     {
       "kind": "interp",
@@ -847,7 +847,7 @@
     {
       "kind": "zsk",
       "label": "税费知识库",
-      "n": 46661
+      "n": 47632
     },
     {
       "kind": "ksdy",
@@ -868,12 +868,12 @@
   "optional_state": "failed",
   "optional_ok": false,
   "optional_error": "扩展模块不完整：ytcol.js:empty",
-  "optional_at": "2026-12-13T12:57:46+0800",
+  "optional_at": "2026-12-13T20:14:34+0800",
   "optional": {
     "state": "failed",
     "ok": false,
     "error": "扩展模块不完整：ytcol.js:empty",
-    "at": "2026-12-13T12:57:46+0800"
+    "at": "2026-12-13T20:14:34+0800"
   },
   "standalone": false,
   "client_safe": false,
