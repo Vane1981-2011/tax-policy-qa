@@ -1,10 +1,10 @@
 {
   "v": 2,
-  "b": "2026-12-14T20:18:10+0800",
+  "b": "2026-12-15T08:28:25+0800",
   "maxd": "2026-12-14",
-  "built_at": "2026-12-14T20:18:10+0800",
+  "built_at": "2026-12-15T08:28:25+0800",
   "source_maxd": "2026-12-14",
-  "stale_days": 0,
+  "stale_days": 1,
   "freshness": "fresh",
   "sync_state": "ok",
   "access_mode": "public",
@@ -827,12 +827,12 @@
   },
   "enc": "gzip",
   "file": "data.json.gz",
-  "bytes": 7920181,
-  "sha256": "3c5d5c414b68be6c",
+  "bytes": 7920178,
+  "sha256": "7900c772eba2b6a1",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
   "lib_bytes": 4003995,
-  "lib_sha256": "3621888624a59061",
+  "lib_sha256": "d8b74b9ba5071f57",
   "lib_counts": [
     {
       "kind": "interp",
@@ -868,12 +868,12 @@
   "optional_state": "failed",
   "optional_ok": false,
   "optional_error": "扩展模块不完整：ytcol.js:empty",
-  "optional_at": "2026-12-14T20:18:05+0800",
+  "optional_at": "2026-12-15T08:28:20+0800",
   "optional": {
     "state": "failed",
     "ok": false,
     "error": "扩展模块不完整：ytcol.js:empty",
-    "at": "2026-12-14T20:18:05+0800"
+    "at": "2026-12-15T08:28:20+0800"
   },
   "standalone": false,
   "client_safe": false,
