@@ -1,8 +1,8 @@
 {
   "v": 2,
-  "b": "2026-12-18T12:36:31+0800",
+  "b": "2026-12-18T20:21:21+0800",
   "maxd": "2026-12-16",
-  "built_at": "2026-12-18T12:36:31+0800",
+  "built_at": "2026-12-18T20:21:21+0800",
   "source_maxd": "2026-12-16",
   "stale_days": 2,
   "freshness": "fresh",
@@ -808,7 +808,7 @@
     {
       "kind": "ksdy",
       "label": "可视答疑",
-      "n": 1855
+      "n": 1869
     },
     {
       "kind": "kj",
@@ -827,12 +827,12 @@
   },
   "enc": "gzip",
   "file": "data.json.gz",
-  "bytes": 7952076,
-  "sha256": "6bb0b56a4bbedc9f",
+  "bytes": 7952080,
+  "sha256": "9826b125dfc82b6f",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
-  "lib_bytes": 4008381,
-  "lib_sha256": "5b1f09d5e5541d51",
+  "lib_bytes": 4008988,
+  "lib_sha256": "1d4f9be550b0c284",
   "lib_counts": [
     {
       "kind": "interp",
@@ -852,7 +852,7 @@
     {
       "kind": "ksdy",
       "label": "可视答疑",
-      "n": 1855
+      "n": 1869
     },
     {
       "kind": "kj",
@@ -868,12 +868,12 @@
   "optional_state": "failed",
   "optional_ok": false,
   "optional_error": "扩展模块不完整：ytcol.js:empty",
-  "optional_at": "2026-12-18T12:36:28+0800",
+  "optional_at": "2026-12-18T20:21:16+0800",
   "optional": {
     "state": "failed",
     "ok": false,
     "error": "扩展模块不完整：ytcol.js:empty",
-    "at": "2026-12-18T12:36:28+0800"
+    "at": "2026-12-18T20:21:16+0800"
   },
   "standalone": false,
   "client_safe": false,
