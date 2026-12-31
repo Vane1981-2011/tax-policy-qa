@@ -1,8 +1,8 @@
 {
   "v": 2,
-  "b": "2026-12-31T08:28:52+0800",
+  "b": "2026-12-31T12:34:05+0800",
   "maxd": "2026-12-30",
-  "built_at": "2026-12-31T08:28:52+0800",
+  "built_at": "2026-12-31T12:34:05+0800",
   "source_maxd": "2026-12-30",
   "stale_days": 1,
   "freshness": "fresh",
@@ -828,11 +828,11 @@
   "enc": "gzip",
   "file": "data.json.gz",
   "bytes": 8057755,
-  "sha256": "2760e6bcc0f86ec9",
+  "sha256": "17c0b624166642b5",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
   "lib_bytes": 4043831,
-  "lib_sha256": "14ff224b282dadc8",
+  "lib_sha256": "5a020d47b4081513",
   "lib_counts": [
     {
       "kind": "interp",
@@ -868,12 +868,12 @@
   "optional_state": "failed",
   "optional_ok": false,
   "optional_error": "扩展模块不完整：kj_off.js, ytcol.js:empty, qa.js",
-  "optional_at": "2026-12-31T08:28:47+0800",
+  "optional_at": "2026-12-31T12:33:59+0800",
   "optional": {
     "state": "failed",
     "ok": false,
     "error": "扩展模块不完整：kj_off.js, ytcol.js:empty, qa.js",
-    "at": "2026-12-31T08:28:47+0800"
+    "at": "2026-12-31T12:33:59+0800"
   },
   "standalone": false,
   "client_safe": false,
