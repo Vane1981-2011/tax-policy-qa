@@ -261,6 +261,23 @@ mark {
 }
 .icon-btn:hover { background: var(--surface-2); border-color: var(--line); color: var(--ink); }
 .icon-btn[aria-pressed="true"] { background: var(--surface-2); border-color: var(--line); color: var(--brand); }
+/* 专题学习手册入口 */
+.hand-link {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 34px; padding: 0 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12px; white-space: nowrap;
+  transition: border-color .16s, color .16s, background .16s;
+}
+.hand-link:hover { border-color: var(--ink-4); color: var(--ink); }
+.hand-link svg { flex: 0 0 auto; }
+@media (max-width: 720px) {
+  .hand-link { width: 34px; padding: 0; justify-content: center; }
+  .hand-link span { display: none; }
+}
 
 /* ---------------- 内容体系 Dock ---------------- */
 
@@ -1982,6 +1999,10 @@ html[data-safe="1"] .ai-foot { display: none; }
         </span>
         <span class="sync-txt"><b id="syncState">检查更新</b><i id="syncTime">—</i></span>
       </button>
+      <a class="hand-link" href="handbook.html" aria-label="新增值税法学习手册" title="新增值税法学习手册：政策原文 / 官方解读 / 学习笔记">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"></path><path d="M8 7h7M8 10.5h5"></path></svg>
+        <span>学习手册</span>
+      </a>
       <button class="icon-btn" id="themeBtn" title="切换主题" aria-pressed="false">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"></path><circle cx="12" cy="12" r="3.6"></circle></svg>
       </button>
@@ -5210,6 +5231,50 @@ window.App = App;
     }
   }
 
+  /* ---------------- 深链接：index.html?open=<站内原文链接> ---------------- */
+
+  function deepTarget() {
+    try {
+      return new URLSearchParams(window.location.search).get('open') || '';
+    } catch (e) { return ''; }
+  }
+
+  function findDocByUrl(list, url) {
+    if (!list) return null;
+    for (var i = 0; i < list.length; i++) {
+      var x = list[i];
+      if (x.u === url) return x;
+      var alt = x.a;
+      if (typeof alt === 'string') {
+        if (alt === url) return x;
+      } else if (alt && alt.indexOf && alt.indexOf(url) >= 0) {
+        return x;
+      }
+    }
+    return null;
+  }
+
+  function openDeepLink(url) {
+    var hit = findDocByUrl(D.policy && D.policy.d, url);
+    if (hit) { jumpTo(hit.id); return; }
+    var afterLib = function () {
+      var libHit = findDocByUrl(D.lib && D.lib.d, url);
+      if (!libHit) {
+        toast('未找到链接指向的站内条目', 'err');
+        return;
+      }
+      if (state.scope !== libHit.k) {
+        setScope(libHit.k).then(function () { jumpTo(libHit.id); });
+      } else {
+        jumpTo(libHit.id);
+      }
+    };
+    if (D.lib) afterLib();
+    else S.loadLib().then(afterLib, function (e) {
+      toast('文档库载入失败：' + (e.message || e), 'err');
+    });
+  }
+
   function boot() {
     cacheDom();
     state.theme = App.store.get('tsq3.theme', null) ||
@@ -5286,6 +5351,8 @@ window.App = App;
       .then(function () {
         S.start();
         renderReader();
+        var deep = deepTarget();
+        if (deep) setTimeout(function () { openDeepLink(deep); }, 0);
         // 知识库不在首屏下载；桌面空闲时再预热「全部」视图
         schedulePrewarm();
         if (!D.version) S.set('idle');
@@ -5587,6 +5654,11 @@ window.App = App;
           App.ui.setScope(s.id);
         }));
       });
+      box.appendChild(omniGroup('专题'));
+      box.appendChild(omniItem('册', '新增值税法学习手册', '政策原文 / 官方解读 / 学习笔记 · 三阶段', '', function () {
+        closeOmni();
+        window.location.href = 'handbook.html';
+      }));
       box.appendChild(omniGroup('操作'));
       box.appendChild(omniItem('⟳', '立即检查数据更新', '对比发布版本，发现即同步', 'S', function () {
         closeOmni();
