@@ -168,7 +168,7 @@ def build_indexes(policy: list[dict], lib: list[dict]):
 
 
 def stable_id(section_id: str, title: str, seq: int, seen: dict) -> str:
-    base = norm_title(re.sub(r"（\d{6,8}更新）|（\d{4}年\d{1,2}月\d{1,2}日更新）", "", title))
+    base = norm_title(re.sub(r"[（(]\d{6,8}更新[）)]|[（(]\d{4}年\d{1,2}月\d{1,2}日更新[）)]", "", title))
     h = hashlib.sha1((section_id + "|" + base).encode("utf-8")).hexdigest()[:10]
     slug = section_id + "-" + h
     if slug in seen:
