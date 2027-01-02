@@ -1,17 +1,17 @@
 {
   "v": 2,
-  "b": "2027-01-02T13:07:55+0800",
+  "b": "2027-01-02T20:00:47+0800",
   "maxd": "2027-01-01",
-  "built_at": "2027-01-02T13:07:55+0800",
+  "built_at": "2027-01-02T20:00:47+0800",
   "source_maxd": "2027-01-01",
   "stale_days": 1,
   "freshness": "fresh",
   "sync_state": "ok",
   "access_mode": "public",
   "distribution": "site",
-  "n": 15121,
+  "n": 15120,
   "r": 21482,
-  "mg": 6361,
+  "mg": 6362,
   "cl": 250,
   "cats": [
     [
@@ -32,7 +32,7 @@
     ],
     [
       "其他税费",
-      1513
+      1512
     ],
     [
       "个人所得税",
@@ -63,7 +63,7 @@
       ],
       [
         "其他税费",
-        683
+        681
       ],
       [
         "个人所得税",
@@ -71,7 +71,7 @@
       ],
       [
         "其他",
-        337
+        338
       ],
       [
         "税费征管",
@@ -197,7 +197,7 @@
       ],
       [
         "北京",
-        360
+        359
       ],
       [
         "青岛",
@@ -217,7 +217,7 @@
       ],
       [
         "江苏",
-        208
+        207
       ],
       [
         "广东",
@@ -311,7 +311,7 @@
     "years": [
       [
         "2026",
-        6356
+        6355
       ],
       [
         "2025",
@@ -489,7 +489,7 @@
     "status": [
       [
         "未标注",
-        13019
+        13018
       ],
       [
         "全文有效",
@@ -831,12 +831,12 @@
   },
   "enc": "gzip",
   "file": "data.json.gz",
-  "bytes": 8073800,
-  "sha256": "4e70d54bd8472d7b",
+  "bytes": 8073488,
+  "sha256": "2e0a64ff54c493d3",
   "lib_file": "library.json.gz",
   "lib_enc": "gzip",
-  "lib_bytes": 4048092,
-  "lib_sha256": "d46f785e15e69b0e",
+  "lib_bytes": 4048122,
+  "lib_sha256": "e407f41a1b37d9fa",
   "lib_counts": [
     {
       "kind": "interp",
@@ -872,12 +872,12 @@
   "optional_state": "failed",
   "optional_ok": false,
   "optional_error": "扩展模块不完整：kj_off.js, ytcol.js:empty, qa.js",
-  "optional_at": "2027-01-02T13:07:50+0800",
+  "optional_at": "2027-01-02T20:00:43+0800",
   "optional": {
     "state": "failed",
     "ok": false,
     "error": "扩展模块不完整：kj_off.js, ytcol.js:empty, qa.js",
-    "at": "2027-01-02T13:07:50+0800"
+    "at": "2027-01-02T20:00:43+0800"
   },
   "standalone": false,
   "client_safe": false,
